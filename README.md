@@ -15,7 +15,14 @@ Generative AI Engineer in Hyderabad. I build LLM applications in Python: an ente
 
 - **AssistedCareer**: a career development and resume-builder platform in Django and React.js, with Django REST Framework APIs, template-driven resume rendering, live preview and PDF export.
 
-The code for these projects isn't public.
+The code for my Enfec and internship work isn't public.
+
+## Projects
+
+- **[Hospital FAQ Chatbot](https://github.com/vardhininalleda/hospital-faq-chatbot)** — MediCare Assistant, a multilingual AI receptionist for a fictional hospital. Grounds every answer in a 107-document knowledge base with BM25 retrieval, routes emergency messages to a fixed safety reply, and falls back across Google Gemini, Groq and a local model. [Live demo](https://hospital-faq-chatbot.vercel.app).
+- **[Real Estate AI Assistant](https://github.com/vardhininalleda/real-estate-ai-assistant)** — Vanabhoomi Estates, a marketing site for a fictional gated community, with a chatbot that answers from an in-repo knowledge base, refuses to invent prices or approvals, and hands off to the sales team. [Live demo](https://real-estate-ai-assistant-jade.vercel.app).
+
+Both are portfolio demos built with Next.js, TypeScript and Google Gemini, using only fictional data.
 
 ## Skills
 
